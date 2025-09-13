@@ -1,0 +1,25 @@
+.autocompleteSearchInput {
+  height: 50px;
+  border: 1px solid #6d6c6c;
+  border-radius: 8px;
+  padding: 0 10px;
+  font-size: medium;
+}
+
+.result-container {
+  border: 1px solid #6d6c6c;
+  border-top: none;
+  overflow: scroll;
+  height: 500px;
+  border-radius: 0 0 8px 8px;
+}
+
+.result-item {
+  text-align: start;
+  padding: 5px 10px;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
