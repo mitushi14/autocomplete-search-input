@@ -10,7 +10,8 @@
   border: 1px solid #6d6c6c;
   border-top: none;
   overflow: scroll;
-  height: 500px;
+  height: auto;
+  max-height: 500px;
   border-radius: 0 0 8px 8px;
 }
 
